@@ -1,0 +1,57 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.vscode/
+
+logs/*.log
+lm-data/
+cfx_datasets/
+
+# Virtual environments
+.venv
+.uv-cache/
+.uv-python/
+files
+workplace/
+.env
+.env.*
+!.env.example
+src/cfx_examiner/check_rag/document-api-config-cfx.yaml
+screenshots
+*.zip
+*.deb
+logs/
+test_data/
+bws.py
+chrome/
+~$*
+*.tmp
+*.temp
+*.bak
+*.wbk
+*.xlk
+*.lock
+!uv.lock
+# Excel / WPS / Office temp artifacts
+*.xlsx:*
+*.xls:*
+*.tmp:*
+*.tmp*
+.~lock.*
+# LangGraph local debug cache
+.langgraph_api/
+knowledge/
+TESTS/
+old/
+fa_report.pptx
+compress_events/
+test_agent/
+output/
+notes.md
+diary.md
+data/shared/research_cache/
+resume.md

@@ -1,0 +1,9 @@
+{
+    "dependencies": [
+        "."
+    ],
+    "graphs": {
+        "validator_generation_agent": "./src/cfx_examiner/code_generator/validator_orchestrator_agent.py:build_validator_generation_agent"
+    },
+    "env": ".env"
+}

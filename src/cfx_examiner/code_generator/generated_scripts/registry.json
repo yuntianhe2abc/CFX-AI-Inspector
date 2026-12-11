@@ -1,0 +1,11 @@
+[
+  {
+    "event_name": "WorkCompleted",
+    "rule_id": "DEMO-001",
+    "rule_text": "Each WorkCompleted must have a preceding WorkStarted with the same TransactionID.",
+    "normalized_event_name": "workcompleted",
+    "normalized_rule_text": "eachworkcompletedmusthaveaprecedingworkstartedwiththesametransactionid.",
+    "script_path": "data\\event_data\\WorkCompleted\\validators\\reviewed\\WorkCompleted_DEMO-001_validator.py",
+    "review_status": "reviewed"
+  }
+]
