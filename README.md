@@ -33,7 +33,7 @@ The project targets Python 3.12. Install the dependencies with uv, then start Fa
 
 ```bash
 uv sync --locked --python 3.12
-uv run uvicorn main:app --app-dir src
+uv run python -m uvicorn main:app --app-dir src
 ```
 
 Copy `.env.example` to `.env` first. Set `OPENAI_API_KEY` for LLM-backed endpoints. Configure `CFX_LLM_MODEL` and optionally `OPENAI_BASE_URL` for an OpenAI-compatible provider. For document research, copy the [retrieval configuration template](src/cfx_examiner/check_rag/document-api-config-cfx.example.yaml) to a private YAML file and set `CFX_DOCUMENT_CONFIG` to its path. The retrieval service needs a populated CFX document collection. Database and GitLab integrations are optional and configured separately. Keep the server local when drafting validators, since verification imports and executes generated Python.
